@@ -4,354 +4,445 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <meta name="description"
-        content="Portfolio of Sarvesh Gupta - Software Developer & Creative. Viewing projects, blogs, and achievements.">
-    <meta name="keywords" content="Portfolio, HTML, CSS, JavaScript, Web Developer, Retro Style, Projects">
+        content="Sarvesh Gupta – Java Full Stack Developer. 2+ years building production-grade web apps.">
+    <meta name="keywords" content="Sarvesh Gupta, Full Stack Developer, Java, React, Spring Boot, Portfolio">
     <meta name="author" content="Sarvesh Gupta">
-    <meta name="robots" content="index, follow">
-
-    <meta property="og:title" content="Sarvesh Gupta - Retro Portfolio">
-    <meta property="og:description" content="A classic style portfolio showcasing my work and writings.">
+    <meta property="og:title" content="Sarvesh Gupta | Full Stack Developer">
+    <meta property="og:description" content="Java Full Stack Developer with 2+ years of experience.">
     <meta property="og:type" content="website">
-
-    <title>SG | Portfolio</title>
+    <title>Sarvesh Gupta | Full Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Manrope:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <div class="container">
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">SG<span class="dot">.</span></div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#certificates">Certs</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="mailto:sarveshguptagkp18@gmail.com" class="nav-cta">Hire Me</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
 
-        <header>
-            <div class="brand">
-                <h1>Sarvesh Gupta</h1>
-                <p>Java Full Stack Developer </p>
+    <!-- HERO -->
+    <section class="hero" id="about">
+        <div class="hero-content">
+            <span class="availability-badge">
+                <span class="pulse-dot"></span>
+                Available for opportunities
+            </span>
+            <h1 class="hero-title">
+                Sarvesh<br>
+                <span class="gradient-text">Gupta</span>
+            </h1>
+            <p class="hero-role">// Java Full Stack Developer</p>
+            <p class="hero-desc">
+                Full Stack Developer with <strong>2+ years</strong> delivering production-grade web applications across
+                Java/Spring Boot and MERN stack. Contributed to high-traffic platforms like
+                Dainik Bhaskar — improving page load by 18% and reducing backend query latency.
+            </p>
+            <div class="hero-actions">
+                <a href="#projects" class="btn-primary">View My Work</a>
+                <a href="https://www.linkedin.com/in/sarvesh-gupta1808/" target="_blank" class="btn-outline">LinkedIn
+                    ↗</a>
             </div>
-            <nav>
-                <ul>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#experience">Work exp.</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#schooling">Education</a></li>
-
-                    <li><a href="#certificates">Certificates</a></li>
-                    <li><a href="#blog">Blog</a></li>
-                </ul>
-            </nav>
-        </header>
-
-        <hr class="divider-thick">
-
-        <section id="about" class="section">
-            <h2>01. About Me</h2>
-            <div class="content-box">
-                <p>Full Stack Developer with 2+ year of experience delivering production-grade web applications across
-                    Java/ Spring Boot and MERN stack
-                    environments. Contributed to high-traffic platforms including Dainik Bhaskar, improving page load
-                    performance by 18% and reducing backend
-                    query latency. Experienced in designing RESTful APIs, optimizing database queries, and implementing
-                    automated testing pipelines to improve
-                    reliability and system performance.</p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-num">2+</span>
+                    <span class="stat-label">Yrs Exp</span>
+                </div>
+                <div class="stat-sep"></div>
+                <div class="stat">
+                    <span class="stat-num">5</span>
+                    <span class="stat-label">Companies</span>
+                </div>
+                <div class="stat-sep"></div>
+                <div class="stat">
+                    <span class="stat-num">35%</span>
+                    <span class="stat-label">Perf Boost</span>
+                </div>
             </div>
-        </section>
+        </div>
+        <div class="hero-visual">
+            <div class="code-card">
+                <div class="code-card-header">
+                    <span class="cc-dot cc-red"></span>
+                    <span class="cc-dot cc-yellow"></span>
+                    <span class="cc-dot cc-green"></span>
+                    <span class="cc-filename">developer.js</span>
+                </div>
+                <div class="code-card-body">
+                    <p><span class="ck">const</span> <span class="cf">developer</span> = {</p>
+                    <p>&nbsp;&nbsp;name: <span class="cs">"Sarvesh Gupta"</span>,</p>
+                    <p>&nbsp;&nbsp;role: <span class="cs">"Full Stack Dev"</span>,</p>
+                    <p>&nbsp;&nbsp;stack: [</p>
+                    <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="cs">"Java"</span>, <span class="cs">"Spring Boot"</span>,
+                    </p>
+                    <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="cs">"React"</span>, <span class="cs">"Node.js"</span>,</p>
+                    <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="cs">"Next.js"</span>, <span class="cs">"MySQL"</span></p>
+                    <p>&nbsp;&nbsp;],</p>
+                    <p>&nbsp;&nbsp;available: <span class="cb">true</span>,</p>
+                    <p>};</p>
+                    <p class="cc-cursor">▋</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-        <hr class="divider-thin">
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section alt-section">
+        <div class="section-wrap">
+            <div class="section-heading">
+                <span class="sec-label">02</span>
+                <h2>Work Experience</h2>
+            </div>
 
-        <section id="experience" class="section">
-            <h2>02. Work Experience</h2>
             <div class="timeline">
 
-                <div class="timeline-item">
-                    <div class="timeline-date">
-                        <span>May 2025 - Present</span>
+                <div class="tl-item fade-in">
+                    <div class="tl-meta">
+                        <span class="tl-period">May 2025 – Present</span>
+                        <span class="tl-org">Tech Mahindra</span>
+                        <span class="tl-current">● Current</span>
                     </div>
-                    <div class="timeline-content">
-                        <h3>Assoicate Software Engineer</h3>
-                        <h4>Tech Mahindra</h4>
+                    <div class="tl-body">
+                        <h3>Associate Software Engineer</h3>
                         <ul>
-                            <li>
-                                Designed and implemented RESTful APIs using Spring Boot for enterprise applications,
-                                improving backend
-                                response time by approximately 15–20% through query optimization and efficient
-                                service-layer design.</li>
-
-                            <li>
-                                Increased unit and end-to-end test coverage by ~20% by writing automated test cases
-                                using JUnit and Cypress,
-                                helping reduce regression issues during QA cycles.
-
-
-                            </li>
-                            <li>
-                                Performed WCAG-based accessibility testing using NVDA screen reader to ensure compliance
-                                with accessibility
-                                standards and improve usability for visually impaired users.
-                            </li>
-                            <li>Collaborated with frontend developers, QA engineers, and business analysts in Agile
-                                sprint cycles to analyze
-                                requirements and deliver scalable backend features.</li>
-
+                            <li>Designed RESTful APIs using Spring Boot for enterprise apps, improving backend response
+                                time by <strong>15–20%</strong> through query optimization.</li>
+                            <li>Increased unit and E2E test coverage by <strong>~20%</strong> via JUnit and Cypress,
+                                reducing regression issues in QA cycles.</li>
+                            <li>Performed WCAG-based accessibility testing with NVDA screen reader for visually impaired
+                                users.</li>
+                            <li>Collaborated with frontend devs, QA, and BAs in Agile sprints to deliver scalable
+                                backend features.</li>
                         </ul>
+                        <div class="tl-tags">
+                            <span>Spring Boot</span><span>JUnit</span><span>Cypress</span><span>REST
+                                API</span><span>Agile</span>
+                        </div>
                     </div>
                 </div>
 
-                <div class="timeline-item">
-                    <div class="timeline-date">
-                        <span>Nov 2024 - May 2024</span>
+                <div class="tl-item fade-in">
+                    <div class="tl-meta">
+                        <span class="tl-period">Nov 2024 – May 2025</span>
+                        <span class="tl-org">RegisterKaro</span>
                     </div>
-                    <div class="timeline-content">
+                    <div class="tl-body">
                         <h3>Frontend Developer</h3>
-                        <h4>RegisterKaro</h4>
                         <ul>
-
-                            <li> Developed responsive and scalable web applications using Next.js and SCSS, ensuring
-                                high performance and
-                                clean UI architecture.</li>
-                            <li>Built and automated workflows using Puppeteer for data extraction, testing, and
-                                repetitive task optimization.
-                            </li>
-                            <li>Converted Figma designs into pixel-perfect, interactive UI components with a strong
-                                focus on usability and
-                                responsiveness.</li>
-                            <li>Leveraged AI-powered developer tools such as Claude, Cursor, and Windsurf to accelerate
-                                coding, debug
-                                efficiently, and enhance code quality.</li>
-                            <li>Improved development efficiency by integrating automation tools and AI-assisted
-                                workflows, reducing manual
-                                effort and speeding up delivery cycles.</li>
-
-
-
-
-
-
-
-
+                            <li>Developed responsive web apps using Next.js and SCSS with high-performance UI
+                                architecture.</li>
+                            <li>Built and automated workflows with Puppeteer for data extraction, testing, and task
+                                optimization.</li>
+                            <li>Converted Figma designs into pixel-perfect, interactive UI components.</li>
+                            <li>Used AI developer tools (Claude, Cursor, Windsurf) to accelerate delivery and improve
+                                code quality.</li>
                         </ul>
+                        <div class="tl-tags">
+                            <span>Next.js</span><span>SCSS</span><span>Puppeteer</span><span>Figma</span>
+                        </div>
                     </div>
                 </div>
 
-                <div class="timeline-item">
-                    <div class="timeline-date">
-                        <span>Apr 2024 - Oct 2024</span>
+                <div class="tl-item fade-in">
+                    <div class="tl-meta">
+                        <span class="tl-period">Apr 2024 – Oct 2024</span>
+                        <span class="tl-org">AST Consulting</span>
                     </div>
-                    <div class="timeline-content">
+                    <div class="tl-body">
                         <h3>React Developer</h3>
-                        <h4>AST Consulting</h4>
-
                         <ul>
-
-                            <li>Improved page load time by 35% on Dainik Bhaskar’s digital platform through code
-                                splitting, caching strategies,
-                                and frontend refactoring.</li>
-                            <li>Built an interactive education portal using React.js with dynamic drag-and-drop UI
-                                components, increasing user
-                                engagement by 40% during beta testing.</li>
-                            <li>Integrated REST APIs and restructured frontend architecture, improving data flow
-                                efficiency and scalability by
-                                25%.</li>
+                            <li>Improved page load time by <strong>35%</strong> on Dainik Bhaskar via code splitting and
+                                caching strategies.</li>
+                            <li>Built interactive education portal with drag-and-drop UI, increasing engagement by
+                                <strong>40%</strong> in beta.</li>
                             <li>Developed 20+ reusable UI components using Redux Toolkit, reducing code redundancy by
-                                25% and
-                                accelerating feature development cycles.</li>
-
-
-
-
+                                25%.</li>
                         </ul>
-
-
+                        <div class="tl-tags">
+                            <span>React</span><span>Redux Toolkit</span><span>REST API</span>
+                        </div>
                     </div>
                 </div>
 
-                <div class="timeline-item">
-                    <div class="timeline-date">
-                        <span>Jan 2024 - March 2024</span>
+                <div class="tl-item fade-in">
+                    <div class="tl-meta">
+                        <span class="tl-period">Jan 2024 – Mar 2024</span>
+                        <span class="tl-org">Acutech Solutions</span>
                     </div>
-                    <div class="timeline-content">
+                    <div class="tl-body">
                         <h3>Software Engineer Intern</h3>
-                        <h4>Acutech Solutions Private Limited</h4>
-                        <p>Migrated a hospital website to Next.js, built reusable Joy UI components, and collaborated
-                            with backend teams using Swagger and MySQL to integrate APIs for authentication and
-                            validation.</p>
+                        <p class="tl-plain">Migrated a hospital website to Next.js, built reusable Joy UI components,
+                            and collaborated with backend teams using Swagger and MySQL to integrate APIs for
+                            authentication and validation.</p>
+                        <div class="tl-tags">
+                            <span>Next.js</span><span>Joy UI</span><span>MySQL</span><span>Swagger</span>
+                        </div>
                     </div>
                 </div>
 
-                <div class="timeline-item">
-                    <div class="timeline-date">
-                        <span>Jul 2023 - Dec 2023</span>
+                <div class="tl-item fade-in">
+                    <div class="tl-meta">
+                        <span class="tl-period">Jul 2023 – Dec 2023</span>
+                        <span class="tl-org">Chetu Inc</span>
                     </div>
-                    <div class="timeline-content">
+                    <div class="tl-body">
                         <h3>Internship Trainee</h3>
-                        <h4>Chetu Inc</h4>
-                        <p>Gained hands-on experience with JavaScript, Core Java, and SQL, building a strong foundation
-                            in frontend development and relational database management.</p>
+                        <p class="tl-plain">Gained hands-on experience with JavaScript, Core Java, and SQL — building a
+                            strong foundation in frontend development and relational database management.</p>
+                        <div class="tl-tags">
+                            <span>JavaScript</span><span>Core Java</span><span>SQL</span>
+                        </div>
                     </div>
-                </div>
-
-                <div class="linkedin-plug">
-                    <p><em>For a complete history, view my <a href="https://www.linkedin.com/in/sarvesh-gupta1808/"
-                                target="_blank">LinkedIn Profile</a>.</em></p>
                 </div>
 
             </div>
-        </section>
-
-
-        <hr class="divider-thin">
-
-
-
-        <section id="projects" class="section">
-            <h2>03. Projects</h2>
-
-            <div class="project-card">
-                <div class="project-img">
-                    <div class="img-placeholder"><img
-                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSxxcx6d7Mq5oCurqzRMOD3WKZ80FTb3eLHw&s"
-                            alt="Project Image"></div>
-                </div>
-                <div class="project-info">
-                    <h3>Video Streaming App</h3>
-
-                    <ul>
-
-                        <li>Leveraged the YouTube Search API to dynamically fetch trending suggestions based on user
-                            input, providing real-time insights into popular
-                            content.</li>
-                        <li>Harnessed the power of the YouTube API with a Google Developer key, resulting in an
-                            exceptional 30% enhancement in the efficiency of
-                            retrieving effective content.</li>
-                        <li>Dockerized the application, ensuring consistent and efficient deployment across various
-                            environments. This simplified the deployment process,
-                            improved scalability.</li>
-
-
-
-
-
-                    </ul>
-
-
-
-                    <div class="tech-stack">
-                        <span>React</span> <span>JS</span> <span>API</span>
-                    </div>
-                    <div class="btn-group">
-                        <a href="https://github.com/SARVESH2120/VideoStreamingApp" target="_blank" class="btn">View
-                            Github</a>
-                        <a href="https://video-streaming-app-y1bs.vercel.app/" target="_blank"
-                            class="btn btn-outline">Live Demo</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <div class="project-img">
-                    <div class="img-placeholder">Project Image</div>
-                </div>
-                <div class="project-info">
-                    <h3>E-Commerce Dashboard</h3>
-                    <p>A comprehensive dashboard for managing inventory. Features chart data visualization without
-                        external libraries.</p>
-                    <div class="btn-group">
-                        <a href="#" class="btn">View Github</a>
-                        <a href="#" class="btn btn-outline">Live Demo</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <hr class="divider-thin">
-
-        <div class="row">
-            <section id="schooling" class="section half-width">
-                <h2>04. Schooling</h2>
-                <ul class="classic-list">
-                    <li>
-                        <strong>Bachelor of Technology</strong><br>
-                        <em>Ajay Kumar Garg Engineering College {ECE}, 2019-2023</em>
-                    </li>
-                    <li>
-                        <strong>Jee Prepration</strong><br>
-                        <em>Resonance Insitute Kota, 2018-2019</em>
-                    </li>
-                    <li>
-                        <strong>Intermediate</strong><br>
-                        <em>Udaya Public School, 2017-2018</em>
-                    </li>
-                    <li>
-                        <strong>High School </strong><br>
-                        <em>Udaya Public School, 2016-2017</em>
-                    </li>
-                </ul>
-            </section>
-
-            <section id="achievements" class="section half-width">
-                <h2>05. Achievements</h2>
-                <ul class="classic-list">
-                    <li>🏆<strong>Medhavi Chhatra Samman Samaroh Certificate </strong><br>
-                        <em>Achieved 92% in Class 10 and was honored with the Medhavi Chhatra Samman Samaroh certificate
-                            by Hon’ble CM Yogi Adityanath for academic excellence.</em>
-                    </li>
-                    <li>🥇 <strong>Academic Project Highlight</strong> <br> <em>Collaborated in a team to build a
-                            Meeting Room Booking System, deployed as a prototype and tested by 150+ college users.</em>
-                    </li>
-                    <!-- <li>💻 </li> -->
-                </ul>
-            </section>
+            <p class="see-more-note">Full history on <a href="https://www.linkedin.com/in/sarvesh-gupta1808/"
+                    target="_blank">LinkedIn ↗</a></p>
         </div>
+    </section>
 
-        <hr class="divider-thin">
-
-        <section id="certificates" class="section">
-            <h2>05. Certificates</h2>
-            <div class="grid-3">
-                <div class="cert-box"><a
-                        href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=B1CCA490CCC111F14EC15FA8A16D2C68D71DD8541287FF90D412F44421B3F343">Oracle
-                        Fusion AI Agent Studio Certified Foundations Associate
-                    </a></div>
-                <div class="cert-box"><a
-                        href="https://drive.google.com/file/d/1WMsCwn-H7R1GG3fqms4dzoHgDXB5JqjF/view">Java Fullstack
-                        Training</a></div>
-                <!-- <div class="cert-box">Meta Frontend Pro</div> -->
-                <div class="cert-box"><a
-                        href="https://drive.google.com/file/d/1aljjuHzLdzNTrIQgz5_-Q4VconIVeTt0/view?usp=drive_link">Tech
-                        Mahindra Java Fullstack Certificate
-                    </a></div>
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+        <div class="section-wrap">
+            <div class="section-heading">
+                <span class="sec-label">03</span>
+                <h2>Projects</h2>
             </div>
-        </section>
 
-        <section id="blog" class="section">
-            <h2>06. The Blog</h2>
-            <article class="blog-post">
-                <h3><a href="https://sarveshgupta.hashnode.dev/what-the-heck-is-a-polyfill-and-why-you-should-care">What
-                        are Polyfills ?</a></h3>
-                <!-- <span class="date">May 31, 2025</span> -->
-                <p>A polyfill is a piece of code (usually JavaScript) that "fills in" the gap.... </p>
-            </article>
-            <hr class="divider-thin">
-            <article class="blog-post">
-                <h3><a
-                        href="https://react-interceptors.hashnode.dev/understanding-react-interceptors-making-api-calls-smarter">Understanding
-                        React Interceptors ?</a></h3>
-                <!-- <span class="date">May 31, 2025</span> -->
-                <p>Interceptors are functions that run before a request is sent or before a response is received....</p>
-            </article>
-        </section>
+            <div class="projects-grid">
 
-        <footer>
-            <div class="footer-content">
-                <p>&copy; <span id="year"></span> Sarvesh gupta. Crafted with ❤️ and Vanilla Code.</p>
-                <div class="socials">
-                    <a href="https://www.linkedin.com/in/sarvesh-gupta1808/">LinkedIn</a> | <a
-                        href="https://github.com/SARVESH2120">Github</a> | <a
-                        href="mailto:sarveshguptagkp18@gmail.com">Email</a>
+                <!-- Project-1 -->
+
+                <div class="project-card fade-in">
+                    <div class="project-img-wrap">
+                        <img src="./assest/TubeSyncExplorer.png"
+                            alt="TubeSync Explorer">
+                        <div class="project-img-overlay">
+                            <a href="https://github.com/SARVESH2120/VideoStreamingApp" target="_blank"
+                                class="ov-btn">GitHub ↗</a>
+                            <a href="https://video-streaming-app-y1bs.vercel.app/" target="_blank"
+                                class="ov-btn ov-btn-accent">Live Demo ↗</a>
+                        </div>
+                    </div>
+                    <div class="project-details">
+                        <h3>TubeSync Explorer</h3>
+                        <p>YouTube Search API integration with real-time trending suggestions. Dockerized for consistent
+                            deployment across environments — boosted content retrieval efficiency by 30%.</p>
+                        <div class="project-chips">
+                            <span>React</span><span>YouTube API</span><span>Docker</span><span>JS</span>
+                        </div>
+                        <div class="project-foot">
+                            <a href="https://github.com/SARVESH2120/VideoStreamingApp" target="_blank">GitHub ↗</a>
+                            <a href="https://video-streaming-app-y1bs.vercel.app/" target="_blank"
+                                class="live-link">Live Demo ↗</a>
+                        </div>
+                    </div>
                 </div>
-            </div>
-        </footer>
 
-    </div>
+                
+
+                <!-- Project-2  -->
+
+                <div class="project-card fade-in">
+                    <div class="project-img-wrap">
+                        <img src="./assest/StickerStore.png"
+                            alt="StickerStore">
+                        <div class="project-img-overlay">
+                            <a href="https://github.com/SARVESH2120/VideoStreamingApp" target="_blank"
+                                class="ov-btn">GitHub ↗</a>
+                            <a href="https://video-streaming-app-y1bs.vercel.app/" target="_blank"
+                                class="ov-btn ov-btn-accent">Live Demo ↗</a>
+                        </div>
+                    </div>
+                    <div class="project-details">
+                        <h3>TubeSync Explorer</h3>
+                        <p>YouTube Search API integration with real-time trending suggestions. Dockerized for consistent
+                            deployment across environments — boosted content retrieval efficiency by 30%.</p>
+                        <div class="project-chips">
+                            <span>React</span><span>YouTube API</span><span>Docker</span><span>JS</span>
+                        </div>
+                        <div class="project-foot">
+                            <a href="https://github.com/SARVESH2120/VideoStreamingApp" target="_blank">GitHub ↗</a>
+                            <a href="https://video-streaming-app-y1bs.vercel.app/" target="_blank"
+                                class="live-link">Live Demo ↗</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Project-3  -->
+
+               
+
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION + ACHIEVEMENTS -->
+    <section id="education" class="section alt-section">
+        <div class="section-wrap">
+            <div class="two-up">
+
+                <div>
+                    <div class="section-heading">
+                        <span class="sec-label">04</span>
+                        <h2>Education</h2>
+                    </div>
+                    <div class="edu-stack">
+                        <div class="edu-row fade-in">
+                            <span class="edu-yr">2019–2023</span>
+                            <div class="edu-info">
+                                <h4>B.Tech – Electronics & Communication</h4>
+                                <p>Ajay Kumar Garg Engineering College</p>
+                            </div>
+                        </div>
+                        <div class="edu-row fade-in">
+                            <span class="edu-yr">2018–2019</span>
+                            <div class="edu-info">
+                                <h4>JEE Preparation</h4>
+                                <p>Resonance Institute, Kota</p>
+                            </div>
+                        </div>
+                        <div class="edu-row fade-in">
+                            <span class="edu-yr">2017–2018</span>
+                            <div class="edu-info">
+                                <h4>Intermediate (12th)</h4>
+                                <p>Udaya Public School</p>
+                            </div>
+                        </div>
+                        <div class="edu-row fade-in">
+                            <span class="edu-yr">2016–2017</span>
+                            <div class="edu-info">
+                                <h4>High School (10th)</h4>
+                                <p>Udaya Public School</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="section-heading">
+                        <span class="sec-label">05</span>
+                        <h2>Achievements</h2>
+                    </div>
+                    <div class="achieve-stack">
+                        <div class="achieve-card fade-in">
+                            <span class="ach-icon">🏆</span>
+                            <div>
+                                <h4>Medhavi Chhatra Samman Samaroh</h4>
+                                <p>Scored 92% in Class 10. Honored by Hon'ble CM Yogi Adityanath for academic
+                                    excellence.</p>
+                            </div>
+                        </div>
+                        <div class="achieve-card fade-in">
+                            <span class="ach-icon">🥇</span>
+                            <div>
+                                <h4>Academic Project Highlight</h4>
+                                <p>Co-built a Meeting Room Booking System deployed as a prototype and tested by 150+
+                                    college users.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section id="certificates" class="section">
+        <div class="section-wrap">
+            <div class="section-heading">
+                <span class="sec-label">06</span>
+                <h2>Certificates</h2>
+            </div>
+            <div class="cert-grid">
+                <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=B1CCA490CCC111F14EC15FA8A16D2C68D71DD8541287FF90D412F44421B3F343"
+                    target="_blank" class="cert-card fade-in">
+                    <span class="cert-ico">🏅</span>
+                    <h4>Oracle Fusion AI Agent Studio</h4>
+                    <p>Certified Foundations Associate</p>
+                    <span class="cert-arrow">View ↗</span>
+                </a>
+                <a href="https://drive.google.com/file/d/1WMsCwn-H7R1GG3fqms4dzoHgDXB5JqjF/view" target="_blank"
+                    class="cert-card fade-in">
+                    <span class="cert-ico">☕</span>
+                    <h4>Java Fullstack Training</h4>
+                    <p>Professional Certification</p>
+                    <span class="cert-arrow">View ↗</span>
+                </a>
+                <a href="https://drive.google.com/file/d/1aljjuHzLdzNTrIQgz5_-Q4VconIVeTt0/view?usp=drive_link"
+                    target="_blank" class="cert-card fade-in">
+                    <span class="cert-ico">💼</span>
+                    <h4>Tech Mahindra Java Fullstack</h4>
+                    <p>Professional Certificate</p>
+                    <span class="cert-arrow">View ↗</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOG -->
+    <section id="blog" class="section alt-section">
+        <div class="section-wrap">
+            <div class="section-heading">
+                <span class="sec-label">07</span>
+                <h2>The Blog</h2>
+            </div>
+            <div class="blog-grid">
+                <a href="https://sarveshgupta.hashnode.dev/what-the-heck-is-a-polyfill-and-why-you-should-care"
+                    target="_blank" class="blog-card fade-in">
+                    <span class="blog-chip">JavaScript</span>
+                    <h3>What are Polyfills?</h3>
+                    <p>A polyfill is a piece of code (usually JavaScript) that "fills in" the gap for features not
+                        natively supported in older browsers...</p>
+                    <span class="blog-cta">Read Article ↗</span>
+                </a>
+                <a href="https://react-interceptors.hashnode.dev/understanding-react-interceptors-making-api-calls-smarter"
+                    target="_blank" class="blog-card fade-in">
+                    <span class="blog-chip">React</span>
+                    <h3>Understanding React Interceptors</h3>
+                    <p>Interceptors are functions that run before a request is sent or before a response is received —
+                        making API calls smarter...</p>
+                    <span class="blog-cta">Read Article ↗</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p class="footer-brand">Sarvesh Gupta</p>
+            <p class="footer-line">Building things for the web.</p>
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/sarvesh-gupta1808/" target="_blank">LinkedIn</a>
+                <a href="https://github.com/SARVESH2120" target="_blank">GitHub</a>
+                <a href="mailto:sarveshguptagkp18@gmail.com">Email</a>
+            </div>
+            <p class="footer-copy">&copy; <span id="year"></span> Sarvesh Gupta. Crafted with ❤️ and Vanilla Code.</p>
+        </div>
+    </footer>
 
     <script src="script.js"></script>
 </body>
