@@ -1,4 +1,4 @@
-/* =============================================
+/* /* =============================================
    VARIABLES & RESET
 ============================================= */
 :root {
@@ -540,8 +540,8 @@ strong { font-weight: 700; color: var(--text); }
 ============================================= */
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
-  gap: 28px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
 }
 
 .project-card {
@@ -550,28 +550,31 @@ strong { font-weight: 700; color: var(--text); }
   border-radius: var(--radius);
   overflow: hidden;
   transition: var(--transition);
+  display: flex;
+  flex-direction: column;
 }
 
 .project-card:hover {
-  transform: translateY(-7px);
-  box-shadow: 0 24px 48px rgba(0,0,0,0.35);
+  transform: translateY(-6px);
+  box-shadow: 0 20px 44px rgba(0,0,0,0.4);
   border-color: var(--border-hi);
 }
 
-/* Square image */
+/* Image — 16:10 wide, fills full width */
 .project-img-wrap {
   position: relative;
   width: 100%;
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 16 / 10;
   overflow: hidden;
   background: var(--card);
+  flex-shrink: 0;
 }
 
 .project-img-wrap img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center;
+  object-position: center top;
   transition: transform 0.45s var(--ease);
 }
 
@@ -582,11 +585,11 @@ strong { font-weight: 700; color: var(--text); }
 .project-img-overlay {
   position: absolute;
   inset: 0;
-  background: rgba(9,9,13,0.72);
+  background: rgba(9,9,13,0.75);
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 14px;
+  gap: 10px;
   opacity: 0;
   transition: var(--transition);
   backdrop-filter: blur(4px);
@@ -596,16 +599,16 @@ strong { font-weight: 700; color: var(--text); }
 
 .ov-btn {
   font-family: var(--font-mono);
-  font-size: 0.8rem;
+  font-size: 0.73rem;
   font-weight: 600;
   color: var(--text);
   background: rgba(255,255,255,0.12);
   border: 1px solid rgba(255,255,255,0.2);
-  padding: 9px 20px;
-  border-radius: 8px;
+  padding: 7px 15px;
+  border-radius: 7px;
   transition: var(--transition);
 }
-.ov-btn:hover { background: rgba(255,255,255,0.2); }
+.ov-btn:hover { background: rgba(255,255,255,0.22); }
 .ov-btn-accent { background: var(--accent) !important; border-color: var(--accent) !important; color: #fff !important; }
 .ov-btn-accent:hover { background: #6d28d9 !important; }
 
@@ -618,7 +621,7 @@ strong { font-weight: 700; color: var(--text); }
 }
 .img-placeholder-text {
   font-family: var(--font-head);
-  font-size: 1.3rem;
+  font-size: 1.1rem;
   font-weight: 700;
   color: var(--dim);
   text-align: center;
@@ -626,46 +629,58 @@ strong { font-weight: 700; color: var(--text); }
   pointer-events: none;
 }
 
-.project-details { padding: 24px; }
+/* Details — compact */
+.project-details {
+  padding: 16px 18px 18px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
 
 .project-details h3 {
   font-family: var(--font-head);
-  font-size: 1.1rem;
+  font-size: 0.95rem;
   font-weight: 700;
-  margin-bottom: 10px;
+  margin-bottom: 7px;
 }
 
 .project-details p {
-  font-size: 0.875rem;
+  font-size: 0.8rem;
   color: var(--muted);
-  line-height: 1.7;
-  margin-bottom: 16px;
+  line-height: 1.65;
+  margin-bottom: 12px;
+  /* clamp to 3 lines so all cards stay uniform */
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
 .project-chips {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 18px;
+  gap: 6px;
+  margin-bottom: 12px;
 }
 
 .project-chips span {
   font-family: var(--font-mono);
-  font-size: 0.71rem;
+  font-size: 0.67rem;
   color: var(--accent);
   background: var(--accent-lo);
   border: 1px solid rgba(124,58,237,0.22);
-  padding: 3px 11px;
+  padding: 2px 9px;
   border-radius: 5px;
 }
 
 .project-foot {
   display: flex;
-  gap: 20px;
+  gap: 16px;
+  margin-top: auto;
 }
 
 .project-foot a {
-  font-size: 0.85rem;
+  font-size: 0.78rem;
   font-weight: 500;
   color: var(--dim);
   transition: var(--transition);
@@ -937,6 +952,7 @@ strong { font-weight: 700; color: var(--text); }
   }
   .hero-visual { display: none; }
   .two-up { grid-template-columns: 1fr; gap: 60px; }
+  .projects-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 800px) {
@@ -973,6 +989,7 @@ strong { font-weight: 700; color: var(--text); }
   .site-footer { padding: 48px 20px; }
 
   .projects-grid { grid-template-columns: 1fr; }
+
   .blog-grid { grid-template-columns: 1fr; }
   .cert-grid { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
 }
