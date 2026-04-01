@@ -993,3 +993,298 @@ strong { font-weight: 700; color: var(--text); }
   .blog-grid { grid-template-columns: 1fr; }
   .cert-grid { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =============================================
+   CODING PROFILES
+============================================= */
+.coding-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.coding-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  transition: var(--transition);
+}
+
+.coding-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(0,0,0,0.3);
+}
+
+.codechef-card:hover { border-color: rgba(90,194,123,0.35); }
+.leetcode-card:hover  { border-color: rgba(255,161,22,0.35); }
+
+/* Header */
+.coding-card-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.platform-logo {
+  width: 44px;
+  height: 44px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding: 8px;
+}
+
+.platform-img { width: 100%; filter: brightness(0) invert(1); }
+.leetcode-logo { padding: 7px; }
+
+.platform-meta { flex: 1; }
+
+.platform-meta h3 {
+  font-family: var(--font-head);
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.profile-handle {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--muted);
+  transition: var(--transition);
+}
+.profile-handle:hover { color: var(--cyan); }
+
+.rating-badge {
+  text-align: center;
+  padding: 8px 14px;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.codechef-badge {
+  background: rgba(90,194,123,0.12);
+  border: 1px solid rgba(90,194,123,0.25);
+}
+
+.leetcode-badge {
+  background: rgba(255,161,22,0.12);
+  border: 1px solid rgba(255,161,22,0.25);
+}
+
+.stars { color: #f59e0b; font-size: 0.8rem; display: block; }
+
+.rating-num {
+  font-family: var(--font-head);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--text);
+  display: block;
+  line-height: 1.1;
+}
+
+.lc-rank {
+  font-size: 0.9rem;
+  color: #ffa116;
+}
+
+/* Stats Row */
+.coding-stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.cstat {
+  padding: 14px 10px;
+  text-align: center;
+  border-right: 1px solid var(--border);
+}
+.cstat:last-child { border-right: none; }
+
+.cstat-val {
+  display: block;
+  font-family: var(--font-head);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--text);
+  line-height: 1;
+  margin-bottom: 5px;
+}
+
+.cstat-key {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  color: var(--dim);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Difficulty stat colors */
+.easy-stat   .cstat-val { color: #4ade80; }
+.medium-stat .cstat-val { color: #fbbf24; }
+.hard-stat   .cstat-val { color: #f87171; }
+
+/* Badges (CodeChef) */
+.coding-badges {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cp-badge {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.8rem;
+  color: var(--muted);
+  padding: 8px 12px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.cp-badge-icon { font-size: 1rem; }
+
+.cp-badge-tier {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin-left: auto;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.bronze {
+  color: #cd7f32;
+  background: rgba(205,127,50,0.12);
+  border: 1px solid rgba(205,127,50,0.25);
+}
+.silver {
+  color: #c0c0c0;
+  background: rgba(192,192,192,0.12);
+  border: 1px solid rgba(192,192,192,0.25);
+}
+
+/* Difficulty Bars (LeetCode) */
+.diff-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.diff-bar-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.diff-label {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  width: 52px;
+  flex-shrink: 0;
+}
+
+.easy-label   { color: #4ade80; }
+.medium-label { color: #fbbf24; }
+.hard-label   { color: #f87171; }
+
+.diff-track {
+  flex: 1;
+  height: 6px;
+  background: var(--card);
+  border-radius: 99px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.diff-fill {
+  height: 100%;
+  border-radius: 99px;
+  transition: width 1s cubic-bezier(0.4,0,0.2,1);
+}
+
+.easy-fill   { background: #4ade80; }
+.medium-fill { background: #fbbf24; }
+.hard-fill   { background: #f87171; }
+
+.diff-pct {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--dim);
+  width: 36px;
+  text-align: right;
+  flex-shrink: 0;
+}
+
+/* CTA */
+.coding-cta {
+  display: block;
+  text-align: center;
+  padding: 11px;
+  border-radius: 9px;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  transition: var(--transition);
+  margin-top: auto;
+}
+
+.codechef-cta {
+  background: rgba(90,194,123,0.1);
+  border: 1px solid rgba(90,194,123,0.25);
+  color: #5ac27b;
+}
+.codechef-cta:hover {
+  background: rgba(90,194,123,0.2);
+  transform: translateY(-1px);
+}
+
+.leetcode-cta {
+  background: rgba(255,161,22,0.1);
+  border: 1px solid rgba(255,161,22,0.25);
+  color: #ffa116;
+}
+.leetcode-cta:hover {
+  background: rgba(255,161,22,0.2);
+  transform: translateY(-1px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .coding-grid { grid-template-columns: 1fr; }
+  .coding-stats-row { grid-template-columns: repeat(2, 1fr); }
+  .cstat:nth-child(2) { border-right: none; }
+  .cstat:nth-child(1),
+  .cstat:nth-child(2) { border-bottom: 1px solid var(--border); }
+}

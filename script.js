@@ -87,3 +87,57 @@ document.addEventListener('DOMContentLoaded', () => {
   console.log('%c Built with Vanilla HTML/CSS/JS', 'color: #22d3ee; font-family: monospace; font-size: 12px;');
 
 });
+
+
+
+
+
+
+
+
+
+
+
+
+// Fetch LeetCode Stats
+fetch('https://alfa-leetcode-api.onrender.com/sarveshgupta1808/solved')
+  .then(r => r.json())
+  .then(data => {
+    const easy   = data.easySolved   || 0;
+    const medium = data.mediumSolved || 0;
+    const hard   = data.hardSolved   || 0;
+    const total  = data.solvedProblem || (easy + medium + hard);
+
+    const totalEasy   = data.totalEasy   || 874;
+    const totalMedium = data.totalMedium || 1838;
+    const totalHard   = data.totalHard   || 826;
+
+    document.getElementById('lc-total').textContent  = total;
+    document.getElementById('lc-easy').textContent   = easy;
+    document.getElementById('lc-medium').textContent = medium;
+    document.getElementById('lc-hard').textContent   = hard;
+
+    // Progress bars (% of total in each tier)
+    setTimeout(() => {
+      document.getElementById('lc-easy-bar').style.width   = Math.round(easy / totalEasy * 100)   + '%';
+      document.getElementById('lc-med-bar').style.width    = Math.round(medium / totalMedium * 100) + '%';
+      document.getElementById('lc-hard-bar').style.width   = Math.round(hard / totalHard * 100)   + '%';
+      document.getElementById('lc-easy-pct').textContent   = easy + '/' + totalEasy;
+      document.getElementById('lc-med-pct').textContent    = medium + '/' + totalMedium;
+      document.getElementById('lc-hard-pct').textContent   = hard + '/' + totalHard;
+    }, 300);
+  })
+  .catch(() => {
+    // If API is down, show fallback
+    document.getElementById('lc-total').textContent = 'N/A';
+  });
+
+// Fetch LeetCode Rank separately
+fetch('https://alfa-leetcode-api.onrender.com/sarveshgupta1808')
+  .then(r => r.json())
+  .then(data => {
+    if (data.ranking) {
+      document.getElementById('lc-rank').textContent = '#' + Number(data.ranking).toLocaleString();
+    }
+  })
+  .catch(() => {});
